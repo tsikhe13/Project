@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevJobs</title>
+  <link rel="stylesheet" href="TS.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="top">
+      <h2>devjobs</h2>
+      <div class="toggle" id="mode-toggle">
+        <span class="icon"><img src ="icons/sunny.svg" alt ="Light Mode"></span>
+        <div class="switch">
+          <div class="dot"></div>
+        </div>
+        <span class="icon"><img src = "icons/moon.svg" alt = "Dark Mode"></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-box">
+    <div class="search-container">
+      <div class="input-icon">
+        <span class="icon"><img src="icons/search.svg" alt="Search"></span>
+        <input type="text" placeholder="Filter by title, companies, expertise...">
+      </div>
+      <div class="divider"></div>
+      <div class="input-icon">
+        <span class="icon"><img src="icons/location.svg" alt="Location"></span>
+        <input type="text" placeholder="Filter by location...">
+      </div>
+    </div>
+    <div class="divider-vertical"></div>
+    <label>
+      <input type="checkbox"> <b>Full Time Only</b>
+    </label>
+    <div class="divider-vertical"></div>
+    <button>Search</button>
+  </section>
+
+  <main class="jobs">
+    <div class="card">
+      <div class="logo orange">scoot</div>
+      <p class="time">5h ago • Full Time</p>
+      <h3>Senior Software Engineer</h3>
+      <p class="company">Scoot</p>
+      <p class="place">United Kingdom</p>
+    </div>
+
+    <div class="card">
+      <div class="logo red">b.</div>
+      <p class="time">20h ago • Part Time</p>
+      <h3>Haskell and PureScript Dev</h3>
+      <p class="company">Blogr</p>
+      <p class="place">United States</p>
+    </div>
+
+    <div class="card">
+      <div class="logo black">v</div>
+      <p class="time">1d ago • Part Time</p>
+      <h3>Midlevel Back End Engineer</h3>
+      <p class="company">Vector</p>
+      <p class="place">Russia</p>
+    </div>
+
+    <div class="card">
+      <div class="logo gray">O</div>
+      <p class="time">2d ago • Full Time</p>
+      <h3>Senior Application Engineer</h3>
+      <p class="company">Office Lite</p>
+      <p class="place">Japan</p>
+    </div>
+
+    <div class="card">
+      <div class="logo green">P</div>
+      <p class="time">2d ago • Part Time</p>
+      <h3>Remote DevOps Engineer</h3>
+      <p class="company">Pod</p>
+      <p class="place">Thailand</p>
+    </div>
+
+    <div class="card">
+      <div class="logo blue">C</div>
+      <p class="time">4d ago • Part Time</p>
+      <h3>Desktop Support Manager</h3>
+      <p class="company">Creative</p>
+      <p class="place">Germany</p>
+    </div>
+  </main>
+
+  <script>
+    const toggle = document.getElementById('mode-toggle');
+    const body = document.body;
+    const dot = document.querySelector('.dot');
+
+    toggle.addEventListener('click', () => {
+      body.classList.toggle('dark');
+      if (body.classList.contains('dark')) {
+        dot.style.left = '22px';
+      } else {
+        dot.style.left = '2px';
+      }
+    });
+  </script>
+
+</body>
+</html>
